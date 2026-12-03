@@ -1,0 +1,9 @@
+{
+  "name": "Looi Local",
+  "short_name": "Looi",
+  "start_url": "/",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#000000",
+  "theme_color": "#000000"
+}

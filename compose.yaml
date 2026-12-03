@@ -1,0 +1,15 @@
+services:
+  looi-app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: looi-local-robot
+    restart: unless-stopped
+    ports:
+      - "${PORT:-3000}:3000"
+    environment:
+      PORT: 3000
+      HOST: 0.0.0.0
+      LLAMA_URL: ${LLAMA_URL:-http://192.168.1.18:8085}
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
